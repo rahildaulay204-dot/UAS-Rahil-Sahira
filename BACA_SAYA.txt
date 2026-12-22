@@ -1,0 +1,7 @@
+CARA MENJALANKAN
+1. Ekstrak file RAR (klik kanan > Extract).
+2. Klik dua kali jalankan.bat
+   atau di PowerShell, dari folder UAS_Kasir: py pembayaran.py
+
+Transaksi tersimpan di transaksi.csv pada folder yang sama.
+Klik dua kali angka Total untuk mengubah nilai belanja.
